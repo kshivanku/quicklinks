@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quick Links</title>
+    <link rel="icon" href="icons/icon32.png">
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>Quick links</h1>
+        <p class="hint">Type $linkedin, $portfolio, or $github in a form, then press Space to expand it.</p>
+      </header>
+
+      <section class="portfolio-card" aria-labelledby="portfolio-section-label">
+        <h2 id="portfolio-section-label">Portfolio</h2>
+        <div class="copy-field">
+          <label class="sr-only" for="portfolio">Portfolio link</label>
+          <input id="portfolio" type="url" placeholder="Portfolio link" autocomplete="url">
+          <button type="button" data-copy="portfolio">Copy</button>
+        </div>
+        <div class="copy-field">
+          <label class="sr-only" for="portfolio-password">Portfolio password</label>
+          <input id="portfolio-password" type="text" placeholder="Password" autocomplete="off">
+          <button type="button" data-copy="portfolioPassword">Copy</button>
+        </div>
+      </section>
+
+      <section class="link-row" aria-labelledby="github-label">
+        <div>
+          <label id="github-label" for="github">GitHub</label>
+          <input id="github" type="url" placeholder="https://github.com/your-name" autocomplete="url">
+        </div>
+        <button type="button" data-copy="github">Copy</button>
+      </section>
+
+      <section class="link-row" aria-labelledby="linkedin-label">
+        <div>
+          <label id="linkedin-label" for="linkedin">LinkedIn</label>
+          <input id="linkedin" type="url" placeholder="https://www.linkedin.com/in/your-name" autocomplete="url">
+        </div>
+        <button type="button" data-copy="linkedin">Copy</button>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
